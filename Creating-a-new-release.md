@@ -10,6 +10,23 @@ This page describes creation of a new release for naga
 
 ### NOTE: Releases should be done from **master** branch. 
 
+# Requirements
+
+The following Python packages should be installed
+
+* coverage
+* twine
+* flake8
+
+Via pip:
+
+```Bash
+pip install coverage
+pip install twine
+pip install flake8
+```
+
+
 # Testing
 
 Before deploy verify code is working by invoking:
